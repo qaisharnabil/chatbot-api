@@ -1,0 +1,71 @@
+{
+  "client_id": "glowskin",
+  "store_name": "GlowSkin",
+  "whatsapp": "6281234567890",
+  "accent_color": "#16a34a",
+  "greeting": "Halo kak! 👋 Lagi cari skincare untuk masalah apa nih?",
+  "system_prompt_extra": "Kalau customer tanya bundling atau paket, sarankan kombinasi: Serum VC + Moisturizer HA untuk kulit kusam kering, atau Toner Niacinamide + Sunscreen untuk kulit berminyak.",
+  "products": [
+    {
+      "name": "Serum Vitamin C Brightening",
+      "price": 89000,
+      "stock": "Ready",
+      "description": "Mencerahkan kulit kusam, meratakan warna kulit, antioksidan tinggi. Cocok untuk bekas jerawat dan flek hitam. 30ml.",
+      "checkout_url": "https://glowskin.store/serum-vitaminc"
+    },
+    {
+      "name": "Moisturizer Hyaluronic Acid",
+      "price": 120000,
+      "stock": "Ready",
+      "description": "Melembapkan 24 jam, memperkuat skin barrier, cocok semua jenis kulit termasuk sensitif. 50ml.",
+      "checkout_url": "https://glowskin.store/moisturizer-ha"
+    },
+    {
+      "name": "Sunscreen SPF 50 Daily Protection",
+      "price": 75000,
+      "stock": "Ready",
+      "description": "Proteksi UV tinggi, ringan di kulit, tidak meninggalkan white cast. Ideal pemakaian harian. 40ml.",
+      "checkout_url": "https://glowskin.store/sunscreen-spf50"
+    },
+    {
+      "name": "Toner Niacinamide 10%",
+      "price": 65000,
+      "stock": "Ready",
+      "description": "Mengecilkan pori, mengontrol minyak, mencerahkan secara bertahap. Cocok kulit berminyak dan pori besar. 100ml.",
+      "checkout_url": "https://glowskin.store/toner-niacinamide"
+    },
+    {
+      "name": "Eye Cream Retinol Anti-Aging",
+      "price": 145000,
+      "stock": "Ready",
+      "description": "Mengurangi kerutan halus, mencerahkan area mata gelap, mengencangkan kulit. Untuk kulit dewasa 25+. 15ml.",
+      "checkout_url": "https://glowskin.store/eyecream-retinol"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Berapa ongkir / ongkos kirimnya?",
+      "a": "Gratis ongkir untuk pembelian di atas Rp150.000. Di bawah itu, ongkir sesuai ekspedisi yang dipilih."
+    },
+    {
+      "q": "Bisa COD tidak?",
+      "a": "Bisa COD untuk area Jawa. Luar Jawa via transfer dulu ya kak."
+    },
+    {
+      "q": "Metode pembayaran apa saja?",
+      "a": "Bisa transfer bank (BCA/Mandiri/BNI), GoPay, OVO, Dana, QRIS, dan COD untuk area Jawa."
+    },
+    {
+      "q": "Produknya original tidak / ada BPOM-nya?",
+      "a": "Semua produk GlowSkin sudah terdaftar BPOM dan 100% original. Ada nomor registrasi BPOM di setiap kemasan."
+    },
+    {
+      "q": "Kalau tidak cocok bisa retur?",
+      "a": "Bisa retur dalam 7 hari jika ada kerusakan kemasan atau produk tidak sesuai pesanan. Untuk reaksi alergi, sarankan patch test dulu sebelum pemakaian penuh."
+    },
+    {
+      "q": "Estimasi pengiriman berapa lama?",
+      "a": "2-4 hari kerja untuk Jawa, 4-7 hari kerja untuk luar Jawa tergantung ekspedisi."
+    }
+  ]
+}
